@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /auth
+Disallow: /prescriptions
+Disallow: /medications
+Disallow: /meal-plans
+Disallow: /sessions
+Disallow: /appointments
+Disallow: /profile
+Disallow: /settings
+
+Sitemap: https://nirogitanman.com/sitemap.xml
